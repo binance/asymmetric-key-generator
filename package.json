@@ -1,6 +1,6 @@
 {
   "name": "asymmetric-key-generator",
-  "version": "1.1.8",
+  "version": "1.2.0",
   "description": "Asymmetric Key Generator",
   "main": "src/main.js",
   "scripts": {
@@ -19,10 +19,13 @@
     "url": "https://www.binance.com"
   },
   "license": "MIT",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "devDependencies": {
     "@electron/notarize": "^3.1.1",
     "electron": "^45.2.1",
-    "electron-builder": "^26.18.1",
+    "electron-builder": "27.0.0-alpha.17",
     "eslint": "^8.50.0",
     "eslint-config-standard": "^17.1.0",
     "eslint-plugin-import": "^2.28.0",
@@ -30,8 +33,9 @@
     "eslint-plugin-promise": "^6.1.1"
   },
   "dependencies": {
+    "commander": "^15.1.0",
     "electron-util": "^1.0.0",
-    "tar": "^7.5.22"
+    "tar": "^8.1.4"
   },
   "overrides": {
     "electron": {

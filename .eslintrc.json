@@ -11,5 +11,6 @@
         "ecmaVersion": "latest"
     },
     "rules": {
+        "quotes": ["error", "double", { "avoidEscape": true, "allowTemplateLiterals": false }]
     }
 }

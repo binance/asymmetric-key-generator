@@ -25,6 +25,8 @@ If it passes the integrity check, it'll return `AsymmetricKeyGenerator-0.5.0-uni
 
 ## Build from source code
 
+Requires [Node.js](https://nodejs.org) 22.12.0 or later (see `.nvmrc`).
+
 Obtain the source code locally and go through the following steps:
 
 ```javascript
