@@ -1,8 +1,8 @@
-const CHANNEL_GENERATE_KEYS = 'generate_keys'
-const CHANNEL_GENERATE_PUBLIC_KEYS = 'generate_public_key'
-const CHANNEL_COPY_KEY = 'copy_key'
-const CHANNEL_SAVE_KEY = 'save_key'
-const CHANNEL_SAVE_KEY_PAIRS = 'save_pairs'
+const CHANNEL_GENERATE_KEYS = "generate_keys"
+const CHANNEL_GENERATE_PUBLIC_KEYS = "generate_public_key"
+const CHANNEL_COPY_KEY = "copy_key"
+const CHANNEL_SAVE_KEY = "save_key"
+const CHANNEL_SAVE_KEY_PAIRS = "save_pairs"
 const GET_ALL_CHANNELS = [CHANNEL_GENERATE_KEYS, CHANNEL_GENERATE_PUBLIC_KEYS, CHANNEL_COPY_KEY, CHANNEL_SAVE_KEY_PAIRS, CHANNEL_SAVE_KEY]
 
 module.exports = {

@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## v1.2.0
+- Update dependencies, including electron-builder 27 (alpha), to fix security vulnerabilities
+- Require Node.js 22.12.0 or later
+- Improve CLI error handling and add `commander` as an explicit dependency
+- Fix lint errors, switch to double quotes and remove unused code
+
 ## v1.1.8
 - Update dependencies
 
